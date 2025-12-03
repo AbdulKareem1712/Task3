@@ -1,0 +1,64 @@
+/* Header always at the top */
+header {
+    background: #db4d4d;
+    color: white;
+    font-size: 14pt;   /* smaller title */
+    text-align: center;
+    padding: 4px 0;    /* reduce height */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+/* Body content spacing to avoid overlap with header/footer */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7f7f7;
+    padding-top: 80px;   /* space for fixed header */
+    padding-bottom: 50px; /* space for fixed footer */
+    margin: 0;
+    
+}
+
+/* Input elements */
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: rgb(152, 197, 152);
+}
+
+/* Main container */
+.main {
+    background: rgb(168, 188, 196);
+    padding: 40px;
+    margin: auto;
+    width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Footer always at the bottom */
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: paleturquoise;
+    text-align: center;
+    padding: 10px;
+}
+header h1 {
+    margin: 0;        /* removes big empty space */
+    padding: 6px 0;   /* small controlled spacing */
+    font-size: 18px;  /* adjust size as you like */
+    line-height: 1.2; /* keeps text compact */
+}
+body {
+    padding-top: 60px; /* reduced from 80 */
+}
